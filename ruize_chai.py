@@ -22,7 +22,10 @@ class Ruize_Chai:
         },
         "humanities": {
             "History": {
-                "England": {"Rise of Wessex", "Norman Conquest"},
+                "England": {
+                    "Rise of Wessex", "Norman Conquest",
+                    "Scientific & Industrial Revolution",
+                },
                 "Japan": {
                     "Asuka Period", "Nara Period", "Heian Period",
                     "Heike rule", "Kamakura Shogunate",
