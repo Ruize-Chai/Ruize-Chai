@@ -1,4 +1,4 @@
-<img src="./assets/Ruize-Chai.svg" width="100%" alt="Ruize Chai — You can also call me Louis. I live in Wuhan, China.">
+<img src="./assets/header-1ea4dc13.svg" width="100%" alt="Ruize Chai — You can also call me Louis. I live in Wuhan, China.">
 
 ```python
 class Ruize_Chai:
