@@ -17,7 +17,7 @@ class Ruize_Chai:
             "Astronomy": ("Orbital dynamics", "N-body systems"),
         },
         "engineering": {
-            "Robotics": ("Drones", "Embodied AI"),
+            "Robotics": ("Drones", "Embodied AI", "ROS", "OpenCV"),
             "Scientific Computing": ("Simulation", "Numerics"),
         },
         "humanities": {
