@@ -12,7 +12,7 @@ class Ruize_Chai:
 
     interests = {
         "science": {
-            "Physics": ("Classical mechanics", "Waves"),
+            "Physics": ("Classical mechanics", "Waves", "QFT", "GR"),
             "Mathematics": ("Probability", "Geometry"),
             "Astronomy": ("Orbital dynamics", "N-body systems"),
         },
