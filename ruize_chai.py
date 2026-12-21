@@ -21,7 +21,11 @@ class Ruize_Chai:
             "Scientific Computing": ("Simulation", "Numerics"),
         },
         "humanities": {
-            "History": ("Wessex", "Sengoku Japan", "Ming China"),
+            "History": {
+                "England": {"Rise of Wessex", "Norman Conquest"},
+                "Japan": {"Sengoku warfare", "Tokugawa rule"},
+                "China": {"Ming army", "Second Sino-Japanese War"},
+            },
             "Philosophy": ("Hume", "Causation"),
             "Literature": ("Tolstoy", "Chekhov"),
         },
