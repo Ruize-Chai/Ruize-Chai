@@ -23,7 +23,12 @@ class Ruize_Chai:
         "humanities": {
             "History": {
                 "England": {"Rise of Wessex", "Norman Conquest"},
-                "Japan": {"Sengoku warfare", "Tokugawa rule"},
+                "Japan": {
+                    "Asuka Period", "Nara Period", "Heian Period",
+                    "Heike rule", "Kamakura Shogunate",
+                    "Nanbokuchō Period", "Muromachi Shogunate",
+                    "Sengoku Jidai", "Edo Shogunate",
+                },
                 "China": {"Ming army", "Second Sino-Japanese War"},
             },
             "Philosophy": ("Hume", "Causation"),
